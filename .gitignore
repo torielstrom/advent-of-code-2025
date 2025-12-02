@@ -1,0 +1,10 @@
+# Puzzle inputs (per AoC rules, don't share)
+input.txt
+*.input
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
